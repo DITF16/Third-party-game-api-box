@@ -1,0 +1,8 @@
+# 存放所有第三方 API 地址
+[api]
+# 光遇每日任务图片 URL
+sky_task_image = "https://api.qmkjcm.cn/api/gy/rwt/images/sc_image.jpg"
+sky_season_candles = "https://api.qmkjcm.cn/api/gy/jl/images/sc_image.jpg"
+sky_replica_location = "https://api.qmkjcm.cn/api/gy/fk/images/sc_image.jpg"
+sky_big_candle = "https://api.qmkjcm.cn/api/gy/dlz/images/sc_image.jpg"
+sky_free_magic = "https://api.qmkjcm.cn/api/gy/mf/images/sc_image.jpg"
